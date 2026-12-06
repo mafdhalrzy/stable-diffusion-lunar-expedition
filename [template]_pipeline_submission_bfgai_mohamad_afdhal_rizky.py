@@ -9,8 +9,8 @@ Original file is located at
 # **Preparing Dependancies**
 """
 
-!pip install -q diffusers transformers accelerate safetensors
-!pip install -q ultralytics
+# !pip install -q diffusers transformers accelerate safetensors
+# !pip install -q ultralytics
 
 import gc
 
