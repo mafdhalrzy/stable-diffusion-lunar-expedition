@@ -1,0 +1,16 @@
+# Core & Stable Diffusion Pipeline (Kriteria 1 & 2)
+torch
+diffusers
+transformers
+accelerate
+safetensors
+ultralytics
+pillow
+numpy
+scipy
+matplotlib
+
+# Streamlit Interface & Deployment (Kriteria 3)
+streamlit
+streamlit-drawable-canvas==0.8.0
+pyngrok
